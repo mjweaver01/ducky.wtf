@@ -44,7 +44,7 @@ const LandingPage: React.FC = () => {
               <pre className="code-content">
                 <code>
                   {'$ npm install -g '}
-                  <span className="code-primary">ducky</span>
+                  <span className="code-primary">@ducky.wtf/cli</span>
                   {'\n$ '}
                   <span className="code-primary">ducky</span>
                   {' http 3000\n\n'}✓ Tunnel established
